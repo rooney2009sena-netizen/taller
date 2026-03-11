@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Taller Desarrollo Web</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <center>
+<nav>
+<h1>Mi Primera Pagina Interactiva</h1>
+
+
+<a href="#">Inicio</a>
+<a href="#">Servicios</a>
+<a href="#">Contacto</a>
+</nav>
+
+<br>
+<div class="content">
+<button onclick="mensaje()">Haz clic aqui</button>
+
+<br><br>
+
+<button onclick="cambiarColor()">Cambiar color de fondo</button>
+
+<br><br>
+
+<h2>Lista de tareas</h2>
+
+<input type="text" id="tarea" placeholder="Escribe una tarea">
+<button onclick="agregar()">Agregar</button>
+
+<ul id="lista"></ul>
+</div>
+<br><br>
+
+<div>
+<h2>Formulario</h2>
+
+<form onsubmit="return validar()">
+
+<input type="text" id="nombre" placeholder="Nombre"><br><br>
+
+<input type="email" id="correo" placeholder="Correo"><br><br>
+
+<button type="submit">Enviar</button>
+
+</form>
+</div>
+</center>
+<script src="script.js"></script>
+
+</body>
+
+</html>
